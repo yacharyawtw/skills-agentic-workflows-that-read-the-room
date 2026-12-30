@@ -10,7 +10,8 @@ permissions:
   contents: read
   issues: read
   pull-requests: read
-engine: copilot-sdk
+engine: gemini
+model: gemini-3.5-flash-lite
 network:
   allowed:
     - github.blog
@@ -23,6 +24,7 @@ tools:
     mode: gh-proxy
     toolsets: [default]
 safe-outputs:
+  threat-detection: false
   create-pull-request:
     allowed-files:
       - "site/content/github-info.md"
